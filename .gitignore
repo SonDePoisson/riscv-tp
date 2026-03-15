@@ -1,0 +1,13 @@
+# Simulation outputs
+*.vcd
+rv32i_sim
+test_alu
+test_regfile
+test_pc
+test_imm
+
+# Copied program file
+program.hex
+
+# macOS
+.DS_Store
