@@ -11,3 +11,4 @@ program.hex
 
 # macOS
 .DS_Store
+.vscode
