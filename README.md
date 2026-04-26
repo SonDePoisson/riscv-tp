@@ -30,5 +30,5 @@ make clean
 
 ## Tools
 
-- [Icarus Verilog](http://iverilog.icarus.com/) — simulation
+- [Icarus Verilog](https://github.com/steveicarus/iverilog) — simulation
 - [Surfer](https://surfer-project.org/) — waveform viewer
